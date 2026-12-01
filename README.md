@@ -102,7 +102,8 @@ void loop() {
 ```
 ## Output:
 
-   <img width="1919" height="972" alt="Screenshot 2025-10-28 161555" src="https://github.com/user-attachments/assets/081d96a6-b8e8-4bf6-a00f-a51d1d64d773" />
+   <img width="1273" height="622" alt="image" src="https://github.com/user-attachments/assets/9d3765ad-106f-4aa7-b4d5-8a73c2cf901a" />
+
 
 
 ## Result:
